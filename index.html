@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <link rel="stylesheet" href="projet30.css">
+    <title>la table du chef</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+</head>
+
+<body>
+    <header class="entete">
+        <div class="logo">
+            <img src="logo1jpg">
+            <span>La table du chef</span>
+        </div>
+    </header>
+
+    <h1>BIENVENUE A LA TABLE DU CHEF !</h1>
+    <h2>ici, chaque convive est traiter en souverain</h2>
+    <span class="intro">PLATS D'ENTRERS</span>
+
+    <div class="produit">
+        <figure>
+            <img src="entree1.jpg" class="cliquable">
+            <figcaption class="nom=produit">Croissant au chocolat</figcaption>
+        </figure>
+        <p>2$</p>
+        <button onclick="afficherListe(this)">ajouter</button>
+        <select class="quantite" onchange="Selectionproduit(this)">
+            <option value="">quantite</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+    </div>
+    <div class="produit">
+        <figure>
+            <img src="entree2.jpg" class="cliquable">
+            <figcaption class="nom=produit">cafe au lait</figcaption>
+        </figure>
+        <p>2$</p>
+        <button onclick="afficherListe(this)">ajouter</button>
+        <select class="quantite" onchange="Selectionproduit(this)">
+            <option value="">quantite</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+    </div>
+
+    <div class="produit">
+        <figure>
+            <img src="entree3.jpg" class="cliquable">
+            <figcaption class="nom=produit">the noir</figcaption>
+        </figure>
+        <p>2$</p>
+        <button onclick="afficherListe(this)">ajouter</button>
+        <select class="quantite" onchange="Selectionproduit(this)">
+            <option value="">quantite</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+    </div>
+
+    <div class="produit">
+        <figure>
+            <img src="entree4.jpg" class="cliquable">
+            <figcaption class="nom=produit">cafe noir</figcaption>
+        </figure>
+        <p>2$</p>
+        <button onclick="afficherListe(this)">ajouter</button>
+        <select class="quantite" onchange="Selectionproduit(this)">
+            <option value="">quantite</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+    </div>
+
+    <div class="produit">
+        <figure>
+            <img src="entree5.jpg" class="cliquable">
+            <figcaption class="nom=produit">pain sucree</figcaption>
+        </figure>
+        <p>2$</p>
+        <button onclick="afficherListe(this)">ajouter</button>
+        <select class="quantite" onchange="Selectionproduit(this)">
+            <option value="">quantite</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+    </div>
+
+    <div class="produit">
+        <figure>
+            <img src="entree6.jpg" class="cliquable">
+            <figcaption class="nom=produit">salade composee</figcaption>
+        </figure>
+        <p>une salade verte avec des oeufs durs, des oignons rouges et des tomates.</p>
+        <p>5$</p>
+        <button onclick="afficherListe(this)">ajouter</button>
+        <select class="quantite" onchange="Selectionproduit(this)">
+            <option value="">quantite</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+    </div>
+      <span class="intro">NOS PLATS</span>
+    <div class="produit">
+        <figure>
+            <img src="plat1.jpg" class="cliquable">
+            <figcaption class="nom=produit">ramen/soupe de nouilles</figcaption>
+        </figure>
+        <p>un bol de soupe asiatique avec des nouilles, des crevettes et un oeuf dur.</p>
+        <p>8$</p>
+        <button onclick="afficherListe(this)">ajouter</button>
+        <select class="quantite" onchange="Selectionproduit(this)">
+            <option value="">quantite</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+    </div>
+
+    <div class="produit">
+        <figure>
+            <img src="plat2.jpg" class="cliquable">
+            <figcaption class="nom=produit">spaghetti rouge</figcaption>
+        </figure>
+        <p>6$</p>
+        <button onclick="afficherListe(this)">ajouter</button>
+        <select class="quantite" onchange="Selectionproduit(this)">
+            <option value="">quantite</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+    </div>
+
+    <div class="produit">
+        <figure>
+            <img src="plat3.jpg" class="cliquable">
+            <figcaption class="nom=produit">poisson frit</figcaption>
+        </figure>
+        <p>un poisson entier frit servi avec des crudites(concombre,tomate).</p>
+        <p>13$</p>
+        <button onclick="afficherListe(this)">ajouter</button>
+        <select class="quantite" onchange="Selectionproduit(this)">
+            <option value="">quantite</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+    </div>
+
+    <div class="produit">
+        <figure>
+            <img src="plat4.jpg" class="cliquable">
+            <figcaption class="nom=produit">pizza au frommage</figcaption>
+        </figure>
+        <p>6$</p>
+        <button onclick="afficherListe(this)">ajouter</button>
+        <select class="quantite" onchange="Selectionproduit(this)">
+            <option value="">quantite</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+    </div>
+
+    <div class="produit">
+        <figure>
+            <img src="plat5.jpg" class="cliquable">
+            <figcaption class="nom=produit">riz blanc au poulet</figcaption>
+        </figure>
+        <p>10$</p>
+        <button onclick="afficherListe(this)">ajouter</button>
+        <select class="quantite" onchange="Selectionproduit(this)">
+            <option value="">quantite</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+    </div>
+
+    <div class="produit">
+        <figure>
+            <img src="plat6.jpg" class="cliquable">
+            <figcaption class="nom=produit">Riz blanc au boeuf</figcaption>
+        </figure>
+        <p>un plat de riz en sauce avec des morceau de viande de boeuf</p>
+        <p>15$</p>
+        <button onclick="afficherListe(this)">ajouter</button>
+        <select class="quantite" onchange="Selectionproduit(this)">
+            <option value="">quantite</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+    </div>
+
+    <div class="produit">
+        <figure>
+            <img src="plat7.jpg" class="cliquable">
+            <figcaption class="nom=produit">Ragout/Goulash</figcaption>
+        </figure>
+        <p>un bol de ragout de viande au piment chaud avec des pommes de terre et des carottes.</p>
+        <p>8$</p>
+        <button onclick="afficherListe(this)">ajouter</button>
+        <select class="quantite" onchange="Selectionproduit(this)">
+            <option value="">quantite</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+    </div>
+
+    <div class="produit">
+        <figure>
+            <img src="plat8.jpg" class="cliquable">
+            <figcaption class="nom=produit">Poulet au cury avec du riz</figcaption>
+        </figure>
+        <p>un bol de poulet en sauce (type Tikka Masala ou cury) accompagne de riz.</p>
+        <p>11$</p>
+        <button onclick="afficherListe(this)">ajouter</button>
+        <select class="quantite" onchange="Selectionproduit(this)">
+            <option value="">quantite</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+    </div>
+
+    <div class="produit">
+        <figure>
+            <img src="plat10.jpg" class="cliquable">
+            <figcaption class="nom=produit">Poulet roti au riz/paella</figcaption>
+        </figure>
+        <p>un grand plat de riz jaune surmonte d'un poulet roti entier.</p>
+        <p>19$</p>
+        <button onclick="afficherListe(this)">ajouter</button>
+        <select class="quantite" onchange="Selectionproduit(this)">
+            <option value="">quantite</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+    </div>
+
+    <div class="produit">
+        <figure>
+            <img src="plat11.jpg" class="cliquable">
+            <figcaption class="nom=produit">Hamburger</figcaption>
+        </figure>
+        <p>un cheeseburger classique avec salade, tomate et cornichons.</p>
+        <p>5$</p>
+        <button onclick="afficherListe(this)">ajouter</button>
+        <select class="quantite" onchange="Selectionproduit(this)">
+            <option value="">quantite</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+    </div>
+
+    <div class="produit">
+        <figure>
+            <img src="plat12.jpg" class="cliquable">
+            <figcaption class="nom=produit">Hot-dog</figcaption>
+        </figure>
+        <p>un Hot-dog classique avec de kla moutarde et du ketchup.</p>
+        <p>3$</p>
+        <button onclick="afficherListe(this)">ajouter</button>
+        <select class="quantite" onchange="Selectionproduit(this)">
+            <option value="">quantite</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+    </div>
+    <span class="intro">NOS DESSERTS</span>
+    <div class="produit">
+        <figure>
+            <img src="dessert1.jpg" class="cliquable">
+            <figcaption class="nom=produit">Pop-corn</figcaption>
+        </figure>
+        <p>0,99$</p>
+        <button onclick="afficherListe(this)">ajouter</button>
+        <select class="quantite" onchange="Selectionproduit(this)">
+            <option value="">quantite</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+    </div>
+
+    <div class="produit">
+        <figure>
+            <img src="dessert2.jpg" class="cliquable">
+            <figcaption class="nom=produit">jus d'orange</figcaption>
+        </figure>
+        <p>2$</p>
+        <button onclick="afficherListe(this)">ajouter</button>
+        <select class="quantite" onchange="Selectionproduit(this)">
+            <option value="">quantite</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+    </div>
+
+    <div class="produit">
+        <figure>
+            <img src="dessert3.jpg" class="cliquable">
+            <figcaption class="nom=produit">jus de banane</figcaption>
+        </figure>
+        <p>2$</p>
+        <button onclick="afficherListe(this)">ajouter</button>
+        <select class="quantite" onchange="Selectionproduit(this)">
+            <option value="">quantite</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+    </div>
+
+    <div class="produit">
+        <figure>
+            <img src="dessert4.jpg" class="cliquable">
+            <figcaption class="nom=produit">jus de l'avocat</figcaption>
+        </figure>
+        <p>2$</p>
+        <button onclick="afficherListe(this)">ajouter</button>
+        <select class="quantite" onchange="Selectionproduit(this)">
+            <option value="">quantite</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+    </div>
+
+    <div class="produit">
+        <figure>
+            <img src="dessert5.jpg" class="cliquable">
+            <figcaption class="nom=produit">gateaux au fraize </figcaption>
+        </figure>
+        <p>9,99$</p>
+        <button onclick="afficherListe(this)">ajouter</button>
+        <select class="quantite" onchange="Selectionproduit(this)">
+            <option value="">quantite</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+    </div>
+
+    <div class="produit">
+        <figure>
+            <img src="dessert6.jpg" class="cliquable">
+            <figcaption class="nom=produit">Brownie chaud</figcaption>
+        </figure>
+        <p>10$</p>
+        <button onclick="afficherListe(this)">ajouter</button>
+        <select class="quantite" onchange="Selectionproduit(this)">
+            <option value="">quantite</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+    </div>
+
+    <div class="produit">
+        <figure>
+            <img src="dessert7.jpg" class="cliquable">
+            <figcaption class="nom=produit">glace royal</figcaption>
+        </figure>
+        <p>13$</p>
+        <button onclick="afficherListe(this)">ajouter</button>
+        <select class="quantite" onchange="Selectionproduit(this)">
+            <option value="">quantite</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+    </div>
+
+    <div class="produit">
+        <figure>
+            <img src="dessert8.jpg" class="cliquable">
+            <figcaption class="nom=produit">gateaux au fraize fondu</figcaption>
+        </figure>
+        <p>12$</p>
+        <button onclick="afficherListe(this)">ajouter</button>
+        <select class="quantite" onchange="Selectionproduit(this)">
+            <option value="">quantite</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+        </select>
+    </div>
+
+    <div id="overlay">
+        <img id="imageGrande">
+    </div>
+    <a id="lienWatsapp" href="https://wa.me/22890519758/" class="watsapp" target="_blank"><img src="icone4.jpg"
+            alt="watsapp">passer ma commande</a>
+            <nav class="bottom-nav">
+                <a href="#accueil" class="nav-item active" onclick="showSection('accueil', this)">
+                    <span class="nav-icon">🏘</span>
+                    <span class="mot">Accueil</span>
+                </a>
+                <a href="#bar" class="nav-item" onclick="showSection('bar, this')">
+                    <span class="nav-icon">🍾</span>
+                    <span class="mot">Bar</span>
+                </a>
+            </nav>
+            <section id="accueil">
+            </section>
+            <section id="bar" style="display: none;">
+            </section>
+</body>
+<script src="script30.js"></script>
+
+</html>
